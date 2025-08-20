@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "time.h": "c",
+        "string.h": "c",
+        "errno.h": "c",
+        "limits": "c",
+        "stdarg.h": "c"
+    }
+}
